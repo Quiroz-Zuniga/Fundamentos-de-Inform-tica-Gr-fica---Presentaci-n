@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fundamentos de Informática Gráfica - Presentación</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="presentation-container">
+    <!-- Slide 1: Portada -->
+    <section class="slide active" data-slide="1">
+      <div class="pixel-border">
+        <div class="university-logo">🎓</div>
+        <h1 class="pixel-title">Universidad Politécnica de Honduras</h1>
+        <div class="subject-box">
+          <h2>Fundamentos de Informática Gráfica</h2>
+          <p class="code">IS-314</p>
+        </div>
+        <div class="work-title">
+          <h3>Fundamentos, tecnologías y aplicación práctica de la informática gráfica 2D</h3>
+        </div>
+        <div class="info-grid">
+          <div class="info-item">
+            <span class="label">Docente:</span>
+            <span>Ing. Marlon Eduardo Suazo Castillo</span>
+          </div>
+          <div class="info-item">
+            <span class="label">Estudiantes:</span>
+            <span>Angie Leusyeli Barahona Padilla</span>
+            <span>Heber Josue Alvarado López</span>
+            <span>Rubén Isai Quiroz Zuniga</span>
+          </div>
+          <div class="info-item">
+            <span class="label">Fecha:</span>
+            <span>La Paz, 23 de octubre del 2025</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 2: Introducción -->
+    <section class="slide" data-slide="2">
+      <div class="pixel-border">
+        <h1 class="slide-title">📖 Introducción</h1>
+        <div class="content-box">
+          <p>La <span class="highlight">informática gráfica</span> es una rama esencial de la computación dedicada al estudio y desarrollo de técnicas para generar, manipular y representar imágenes mediante sistemas digitales.</p>
+          
+          <div class="key-points">
+            <div class="point">
+              <span class="icon">🎯</span>
+              <span>Facilita la interacción humano-computadora a través de elementos visuales</span>
+            </div>
+            <div class="point">
+              <span class="icon">🖼️</span>
+              <span>Permite crear entornos gráficos 2D y 3D</span>
+            </div>
+            <div class="point">
+              <span class="icon">⚙️</span>
+              <span>Incluye tecnologías de salida: monitores, impresoras, tarjetas gráficas</span>
+            </div>
+            <div class="point">
+              <span class="icon">🖱️</span>
+              <span>Sistemas gráficos interactivos en tiempo real</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 3: Definición y Visión General -->
+    <section class="slide" data-slide="3">
+      <div class="pixel-border">
+        <h1 class="slide-title">💡 Definición y Visión General</h1>
+        <div class="content-box">
+          <div class="definition-box">
+            <h3>¿Qué es la Informática Gráfica?</h3>
+            <p>Conjunto de técnicas y sistemas con los que los ordenadores crean, manipulan y representan imágenes o datos visuales.</p>
+          </div>
+          
+          <div class="features-grid">
+            <div class="feature">
+              <div class="feature-icon">🎨</div>
+              <h4>Síntesis</h4>
+              <p>Creación de contenido visual</p>
+            </div>
+            <div class="feature">
+              <div class="feature-icon">⚡</div>
+              <h4>Procesamiento</h4>
+              <p>Manipulación de imágenes</p>
+            </div>
+            <div class="feature">
+              <div class="feature-icon">👁️</div>
+              <h4>Visualización</h4>
+              <p>Representación 2D/3D</p>
+            </div>
+            <div class="feature">
+              <div class="feature-icon">🎮</div>
+              <h4>Interacción</h4>
+              <p>Animación y control</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 4: Tecnologías de Salida -->
+    <section class="slide" data-slide="4">
+      <div class="pixel-border">
+        <h1 class="slide-title">🖥️ Tecnologías de Salida</h1>
+        <div class="content-box">
+          <div class="tech-section">
+            <h3>Dispositivos de Salida</h3>
+            <div class="device-list">
+              <div class="device">🖥️ Monitores (CRT, LCD, OLED)</div>
+              <div class="device">🖨️ Impresoras gráficas</div>
+              <div class="device">📊 Plotters</div>
+              <div class="device">📽️ Proyectores</div>
+            </div>
+          </div>
+
+          <div class="tech-section">
+            <h3>Tipos de Sistemas</h3>
+            <div class="system-types">
+              <div class="system-type">
+                <h4>📐 Vectorial</h4>
+                <p>Dibuja líneas/curvas directamente</p>
+              </div>
+              <div class="system-type">
+                <h4>🔲 Raster</h4>
+                <p>Matriz de píxeles con frame buffer</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="components">
+            <span class="component">Hardware: Tarjetas gráficas</span>
+            <span class="component">Software: Drivers, APIs</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 5: Evolución Histórica -->
+    <section class="slide" data-slide="5">
+      <div class="pixel-border">
+        <h1 class="slide-title">📅 Evolución Histórica</h1>
+        <div class="content-box">
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="year">1950s</div>
+              <div class="event">
+                <h4>🖥️ Primeros Monitores</h4>
+                <p>Monitores vectoriales iniciales</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="year">1960s</div>
+              <div class="event">
+                <h4>✏️ Sketchpad</h4>
+                <p>Ivan Sutherland - Primer sistema interactivo de dibujo</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="year">1980s</div>
+              <div class="event">
+                <h4>🎨 Revolución del Color</h4>
+                <p>Tarjetas gráficas y sistemas de color</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="year">Actualidad</div>
+              <div class="event">
+                <h4>🚀 Motores Modernos</h4>
+                <p>Unity, Unreal Engine, Ray Tracing, IA</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 6: Algoritmo de Bresenham -->
+    <section class="slide" data-slide="6">
+      <div class="pixel-border">
+        <h1 class="slide-title">📏 Algoritmo de Bresenham</h1>
+        <div class="content-box">
+          <div class="algorithm-box">
+            <h3>Algoritmo de Dibujo Lineal</h3>
+            <p>Determina los puntos de un raster para formar una aproximación cercana a una línea recta entre dos puntos.</p>
+          </div>
+
+          <div class="characteristics">
+            <h4>✨ Características:</h4>
+            <div class="char-list">
+              <div class="char-item">➕ Solo usa suma de enteros</div>
+              <div class="char-item">➖ Resta simple</div>
+              <div class="char-item">🔄 Bit shifting</div>
+              <div class="char-item">⚡ Operaciones muy eficientes</div>
+            </div>
+          </div>
+
+          <div class="usage-box">
+            <h4>📌 Uso Principal:</h4>
+            <p>Dibujar primitivas lineales en imágenes de mapa de bits (pantallas de ordenador)</p>
+          </div>
+
+          <div class="canvas-demo">
+            <canvas id="bresenham-canvas" width="400" height="200"></canvas>
+            <p class="demo-label">Demostración de línea con Bresenham</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 7: Círculo -->
+    <section class="slide" data-slide="7">
+      <div class="pixel-border">
+        <h1 class="slide-title">⭕ Algoritmo de Círculo</h1>
+        <div class="content-box">
+          <div class="formula-box">
+            <h3>Fórmula Base</h3>
+            <p class="formula">x² + y² = r²</p>
+          </div>
+
+          <div class="algorithm-steps">
+            <h4>🔄 Proceso:</h4>
+            <div class="step">1️⃣ Comienza en (0, r)</div>
+            <div class="step">2️⃣ Recorre uno de los octantes</div>
+            <div class="step">3️⃣ Usa parámetro de decisión para elegir píxel más cercano</div>
+            <div class="step">4️⃣ Refleja puntos en otros octantes</div>
+          </div>
+
+          <div class="benefits">
+            <h4>✅ Beneficios:</h4>
+            <span class="benefit">Operaciones enteras simples</span>
+            <span class="benefit">Aprovecha simetría</span>
+            <span class="benefit">Alta velocidad</span>
+          </div>
+
+          <div class="canvas-demo">
+            <canvas id="circle-canvas" width="400" height="200"></canvas>
+            <p class="demo-label">Círculo usando algoritmo de Bresenham</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 8: Algoritmo Scanline -->
+    <section class="slide" data-slide="8">
+      <div class="pixel-border">
+        <h1 class="slide-title">🎨 Algoritmo Scanline</h1>
+        <div class="content-box">
+          <div class="algo-description">
+            <h3>Relleno de Polígonos</h3>
+            <p>Algoritmo de líneas de escaneo para rellenar polígonos cerrados píxel a píxel, línea por línea horizontal.</p>
+          </div>
+
+          <div class="process-steps">
+            <h4>⚙️ Funcionamiento:</h4>
+            <div class="process-step">
+              <span class="step-num">1</span>
+              <span>Define línea de escaneo de y mínima a máxima</span>
+            </div>
+            <div class="process-step">
+              <span class="step-num">2</span>
+              <span>Calcula intersecciones con bordes del polígono</span>
+            </div>
+            <div class="process-step">
+              <span class="step-num">3</span>
+              <span>Ordena intersecciones según coordenada x</span>
+            </div>
+            <div class="process-step">
+              <span class="step-num">4</span>
+              <span>Rellena píxeles entre pares de intersecciones</span>
+            </div>
+          </div>
+
+          <div class="data-structures">
+            <div class="structure">
+              <h4>📊 Edge Table (ET)</h4>
+              <p>Lista bordes con yMin, yMax, xOfYmin, pendiente</p>
+            </div>
+            <div class="structure">
+              <h4>📋 Active Edge List (AEL)</h4>
+              <p>Bordes que cruzan cada línea de escaneo</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 9: Aliasing y Antialiasing -->
+    <section class="slide" data-slide="9">
+      <div class="pixel-border">
+        <h1 class="slide-title">🔍 Aliasing y Antialiasing</h1>
+        <div class="content-box">
+          <div class="concept-section">
+            <div class="concept-card bad">
+              <h3>❌ Aliasing</h3>
+              <p>Artefactos visuales que ocurren al muestrear formas continuas en una grilla de píxeles.</p>
+              <div class="effect">Efecto "escalera" (jaggies) en bordes diagonales</div>
+            </div>
+
+            <div class="concept-card good">
+              <h3>✅ Antialiasing</h3>
+              <p>Técnicas para reducir o eliminar artefactos y producir bordes más suaves.</p>
+            </div>
+          </div>
+
+          <div class="methods">
+            <h4>🛠️ Métodos Comunes:</h4>
+            <div class="method">
+              <span class="method-icon">📐</span>
+              <div>
+                <strong>Alta Resolución:</strong>
+                <span>Mayor densidad de píxeles</span>
+              </div>
+            </div>
+            <div class="method">
+              <span class="method-icon">🔬</span>
+              <div>
+                <strong>Supersampling (SSAA):</strong>
+                <span>Renderizar a mayor resolución y reducir</span>
+              </div>
+            </div>
+            <div class="method">
+              <span class="method-icon">📊</span>
+              <div>
+                <strong>Prefiltrado:</strong>
+                <span>Calcular cobertura de área del píxel</span>
+              </div>
+            </div>
+            <div class="method">
+              <span class="method-icon">🎨</span>
+              <div>
+                <strong>Post-filtrado:</strong>
+                <span>MLAA, SMAA - Filtros sobre imagen renderizada</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 10: Ejemplos Prácticos -->
+    <section class="slide" data-slide="10">
+      <div class="pixel-border">
+        <h1 class="slide-title">💻 Ejemplos Prácticos</h1>
+        <div class="content-box">
+          <div class="examples-grid">
+            <div class="example-card">
+              <div class="example-icon">🎮</div>
+              <h3>Videojuegos</h3>
+              <p>Renderizado en tiempo real, física, animación</p>
+            </div>
+            <div class="example-card">
+              <div class="example-icon">🎬</div>
+              <h3>Animación Digital</h3>
+              <p>Películas, efectos especiales, CGI</p>
+            </div>
+            <div class="example-card">
+              <div class="example-icon">🏗️</div>
+              <h3>CAD/CAM</h3>
+              <p>Diseño asistido por computadora</p>
+            </div>
+            <div class="example-card">
+              <div class="example-icon">🏥</div>
+              <h3>Visualización Médica</h3>
+              <p>Imágenes 3D de tomografías y resonancias</p>
+            </div>
+            <div class="example-card">
+              <div class="example-icon">🌐</div>
+              <h3>Realidad Virtual</h3>
+              <p>Entornos inmersivos interactivos</p>
+            </div>
+            <div class="example-card">
+              <div class="example-icon">📱</div>
+              <h3>Interfaces Gráficas</h3>
+              <p>UI/UX de aplicaciones modernas</p>
+            </div>
+            <a href="/dragon/Index.html" target="_blank" class="example-link">
+               <div class="example-card">
+                <div class="example-icon">🐉</div>
+                <h3>Dragon interactivo</h3>
+                <p>Un dragón con lineas suaves y detalles pixelados</p>
+            </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 11: Conclusiones -->
+    <section class="slide" data-slide="11">
+      <div class="pixel-border">
+        <h1 class="slide-title">🎯 Conclusiones</h1>
+        <div class="content-box">
+          <div class="conclusion-text">
+            <p>La <strong>informática gráfica</strong> ha evolucionado hasta convertirse en una herramienta indispensable en la ciencia, la industria y el entretenimiento.</p>
+            
+            <div class="conclusion-points">
+              <div class="conclusion-point">
+                <span class="point-icon">🔧</span>
+                <p>Las tecnologías de salida y sistemas gráficos interactivos han transformado la representación y manipulación de datos visuales</p>
+              </div>
+              <div class="conclusion-point">
+                <span class="point-icon">📐</span>
+                <p>Las primitivas 2D y sus algoritmos garantizan precisión y optimización del procesamiento gráfico</p>
+              </div>
+              <div class="conclusion-point">
+                <span class="point-icon">✨</span>
+                <p>El antialiasing y métodos de relleno mejoran constantemente la calidad visual y el realismo</p>
+              </div>
+              <div class="conclusion-point">
+                <span class="point-icon">🎨</span>
+                <p>La informática gráfica combina ciencia, arte y tecnología para crear representaciones digitales precisas, estéticas e interactivas</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 12: Referencias -->
+    <section class="slide" data-slide="12">
+      <div class="pixel-border">
+        <!-- <h1 class="slide-title">📚 Referencias</h1>
+        <div class="content-box">
+          <div class="references-list">
+            <div class="reference">
+              <span class="ref-icon">🔗</span>
+              <div>
+                <strong>BCA labs</strong>
+                <p>https://bcalabs.org/subject/bresenhams-circle-drawing-algorithm-in-computer-graphics</p>
+              </div>
+            </div>
+            <div class="reference">
+              <span class="ref-icon">🔗</span>
+              <div>
+                <strong>GeeksforGeeks</strong>
+                <p>https://www.geeksforgeeks.org/computer-graphics/introduction-to-computer-graphics/</p>
+              </div>
+            </div>
+            <div class="reference">
+              <span class="ref-icon">🔗</span>
+              <div>
+                <strong>LMU Notes</strong>
+                <p>https://cs.lmu.edu/~ray/notes/graphicsintro/</p>
+              </div>
+            </div>
+            <div class="reference">
+              <span class="ref-icon">🔗</span>
+              <div>
+                <strong>RUN PDF</strong>
+                <p>https://staff.run.edu.ng/oermedia/2486060115730.pdf</p>
+              </div>
+            </div>
+            <div class="reference">
+              <span class="ref-icon">🔗</span>
+              <div>
+                <strong>Tutorialspoint</strong>
+                <p>https://www.tutorialspoint.com/computer_graphics/computer_graphics_scan_line_algorithm.htm</p>
+              </div>
+            </div>
+            <div class="reference">
+              <span class="ref-icon">🔗</span>
+              <div>
+                <strong>Wikipedia</strong>
+                <p>https://en.wikipedia.org/wiki/Bresenham%27s_line_algorithm</p>
+              </div>
+            </div>
+          </div> -->
+          <div class="thank-you">
+            <h2>¡Gracias por su atención! 🎓</h2>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- Controls UI -->
+  <div id="controls">
+    <button id="fullscreen-btn" title="Pantalla completa (F)">⛶</button>
+    <div id="slide-counter">
+      <span id="current-slide">1</span> / <span id="total-slides">12</span>
+    </div>
+    <div id="instructions">Presiona <kbd>D</kbd> para avanzar | <kbd>A</kbd> para retroceder | <kbd>F</kbd> para pantalla completa</div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
